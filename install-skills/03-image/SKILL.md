@@ -812,6 +812,62 @@ metadata:
 | **E31 双色礼包条（条件｜赠品）** 🆕 | 有赠品但有条件，要一条讲完（只 BoFu） | 一条横胶囊左右两半不同色：左半写条件、右半写送什么，右端放赠品小图，`one horizontal capsule bar split into two colour halves — left half states the condition, right half states the free gift — with a small product thumbnail at the right end` |
 | **E32 两数字横向对撞 ＋ 中间闪电** 🆕 | 讲「同一件事从 X 变成 Y」的效率差 | 两个巨大数字并排同一水平线，中间一道闪电，左边旧数字压暗、右边新数字用亮色，`two oversized numbers placed side by side on the same baseline with a lightning bolt between them, the left/old number dimmed and the right/new number in the bright accent colour` |
 | **E33 四周飞散技能标签** 🆕 | 要让人感觉「会的东西很多」，又不想排成整齐的 icon 圈 | 主体周围随意散布浅色小标签，各自带一点角度，每个只放一个短词，`small light-coloured tag chips scattered loosely around the subject at slight random angles, each holding one short skill word` |
+| **E34 多列大纲块** 🆕 | 要讲清「到底教什么／包含什么」，给理性受众 | 三到四列并排的内容块，每列一个小标题＋几行细项，`3–4 side-by-side outline columns, each with a coloured sub-heading and a few short line items` |
+| **E35 手托发光核心球** 🆕 | 要把「这套系统／核心能力」具象成一个东西 | 真人双手托起一颗发光的球体，光打在脸上，`the subject holding a glowing energy orb in both hands, its light spilling onto the face` |
+| **E36 单一隐喻物件撑全张** 🆕 | 品牌层／造词阶段，资讯量要为零 | 一个物件占满整张、字最多两行，`ONE single symbolic object filling the entire frame, at most two lines of type, nothing else` |
+| **E37 贴纸标（便利贴感）** 🆕 | 要贴一个数字／名额上去，但不想做成正式徽章 | 一张微微倾斜的黄色便利贴／贴纸压在画面上放一个数字，`a slightly tilted yellow sticky-note sticker placed over the layout holding one number` |
+| **E38 手机破出画框 ＋ 内容飞散** 🆕 | 要表现「一支手机就出得来一整批」 | 手机斜放并破出画框边界，内容缩图从屏幕里飞散出来，`a phone tilted and breaking out past the frame edge, content thumbnails bursting out of its screen` |
+| **E39 卡通插画人物／吉祥物** 🆕 | 题材硬（法规／B2B／补习）但想要亲和感 | Q 版插画人物或品牌吉祥物，可从画面边缘探头进来，`a cute flat-illustration character / brand mascot, may peek in from the edge of the frame` |
+| **E40 上下两排一一对应（❌症状 → ✅解法）** 🆕 | 先诊断再开药：症状与解法要一格对一格 | 上面一排 ❌ 症状卡、下面一排 ✅ 对应解法，两排格数一样、位置对齐，`a top row of ❌ symptom cards and a bottom row of ✅ solution icons, same count, vertically aligned one-to-one` |
+| **E41 编号步骤流程（1→2→3）** 🆕 | 要讲「怎么做／几步走」 | 三到四个步骤横排或竖排，每个带编号 1／2／3 ＋ 一行动作说明，`3–4 numbered step blocks, each with a big step number and one line of action copy` |
+| **E42 左上角折角标** 🆕 | 要一个「现在就该动」的角标（UPGRADE NOW／LAST CALL） | 左上角一条斜的实色折角带写短句，`a diagonal solid-colour corner ribbon at the top-left carrying a short urgent phrase` |
+| **E43 对话泡／云朵框** 🆕 | 要让一句话像「有人在跟你说」 | 一个白色对话泡或云朵形色块装标题，带一个小尖角，`a white speech bubble / cloud-shaped block holding the headline, with a small pointer tail` |
+| **E44 本地地标剪影** 🆕 | 要一眼「这是本地的」 | 底部一排本地地标剪影（双子塔／清真寺／城市天际线），`a silhouette skyline of local landmarks along the bottom edge` |
+| **E45 赠品圆卡组（一大三小）** 🆕 | 有好几样赠品，要一次数完 | 一个大圆卡＋三个小圆卡围着，每张一件赠品，`one large circular gift card with three smaller circular cards clustered around it, each showing one free item` |
+| **E46 斜切色块** 🆕 | 要把版面切成两个态度不同的区 | 一道斜向实色／渐层色块把画面切开，标语压在色块上，`a diagonal solid or gradient colour band slicing across the layout with the slogan sitting on it` |
+| **E47 具体障碍物实拍** 🆕 | 抽象的「做不到」要变成看得见的东西 | 一个具体的障碍物实拍（上锁的门／铁链／关着的闸），`a photographed literal obstacle — a chained door, a shutter, a locked gate` |
+| **E48 并排规格价格卡（2–3 格）** 🆕 | 有两三个规格，要人选「哪个」不是「买不买」 | 底部两到三张并排价格卡，每张上小字规格、下大字价格，`2–3 price cards side by side at the bottom, each with a small spec label above and a big price below` |
+| **E49 奖池／赠品网格** 🆕 | 好处很多，要摊开来数给人看 | 一格格奖品网格，每格左图右文写「×N ＋ 名称」，`a grid of prize cells, each showing a thumbnail plus quantity ×N and the item name` |
+| **E50 左右分色对抗** 🆕 | 天生「A vs B」（旧做法 vs 你的做法／两个阵营） | 画面从中间劈成两种主色，两边各排一组人／物，中央一枚徽章或一个 VS，`the frame split down the middle into two contrasting brand colours, a line-up on each side, one badge or 'VS' mark at the centre` |
+| **E51 数量 ×N 红角标** 🆕 | 一堆实物，要标出每样有几份 | 每件实物角上挂一个红色圆角标写 ×N，`a small red rounded tag pinned to each item stating ×N` |
+| **E52 全出血人物（不留白边）** 🆕 | 要力量感，人物本身就是版面 | 人物实拍满版出血、不留白边，色块只压底部一条，`a full-bleed action photograph of the subject with no white margin, only a bottom colour band over it` |
+| **E53 奖杯／奖座实体** 🆕 | 有奖项／认证，要它当主角 | 前景立一座立体奖杯／奖座并单独打光，主体退到背景，`a three-dimensional trophy standing in the foreground under its own spotlight, the main subject falling back` |
+| **E54 衬线断行大字** 🆕 | 要贵气、要慢下来读 | 衬线字标题刻意断成三行、左对齐，`a serif headline deliberately broken into three left-aligned lines` |
+| **E55 数字＋单位组合大字** 🆕 | 卖点是一个带单位的量（9.62 Acres／30 分钟／5 间分店） | 数字与单位排成一组当主标，数字大、单位小贴着，`the number and its unit set as one headline lock-up, the figure large and the unit small and tucked beside it` |
+| **E56 证书细线外框** 🆕 | 要「正式、官方、有资格」的感觉 | 整张外围一圈细线证书边框，内容居中，`a thin certificate-style rule border framing the whole poster, content centred inside` |
+| **E57 口语对话体文字** 🆕 | 不想像广告，要像朋友讲话 | 一段完全口语的短文字段落当主体，几乎不做设计，`a short block of casual conversational copy as the main content, almost no styling` |
+| **E58 一排人并肩站** 🆕 | 讲「一群人／带朋友来／团队」 | 一排真人并肩站成一列、同一水平线，`a row of real people standing shoulder to shoulder on the same baseline` |
+| **E59 液体／材料飞溅** 🆕 | 食品／饮料要「新鲜、正在发生」 | 液体或材料在半空飞溅围着产品，`liquid or ingredients splashing in mid-air around the product` |
+| **E60 由小到大排成上升线** 🆕 | 讲升级／加大／越买越划算 | 同类产品从小排到大形成一条上升线，`the same product lined up from smallest to largest, forming a rising diagonal` |
+| **E61 实物卡片扇形叠放** 🆕 | 发卡／发券／发资格 | 几张实物卡片像扑克一样扇形叠放，`several physical cards fanned out like a hand of playing cards` |
+| **E62 产品俯拍拼盘** 🆕 | 品项多，要「东西真的很多」 | 一整盘产品从正上方俯拍拼在一起，`a top-down flat-lay of the full product range packed together` |
+| **E63 手举产品特写（手入镜）** 🆕 | 产品本身好看，最省事的一张 | 一只手举着产品的大特写，手入镜、背景虚化，`a close-up of one hand holding the product up, hand in frame, background thrown out of focus` |
+| **E64 底部资料块（三行）** 🆕 | 招人／招加盟，要写清薪资・地点・联络 | 底部一块深色区排三行资料（薪资／年龄／地点）＋ 一个电话方块，`a dark information block at the bottom listing three lines of details plus a phone number tile` |
+| **E65 绿色 WhatsApp 联络条** 🆕 | 马来西亚落地转化，最直接的 CTA | 最底一条绿色横条放 WhatsApp icon ＋ 号码，`a green WhatsApp contact bar across the very bottom with the icon and number` |
+| **E66 时段上下分段（☀️／🌙）** 🆕 | 有班表／时段（上午班・下午班） | 画面上下切两段，上段☀️ 下段🌙 各写时段与内容，`the frame split into an upper ☀️ daytime half and a lower 🌙 evening half, each labelled with its session` |
+| **E67 迷你人偶站在主体上** 🆕 | 要把「我们在帮你处理」画出来 | 几个迷你小人／医生站在主体（脸／产品）上像在施工，`several miniature figures standing on the subject as if working on it` |
+| **E68 金色徽带／绶带** 🆕 | 有名次／第一名／得奖 | 一条斜挂的金色绶带写名次，`a gold sash ribbon draped diagonally carrying the ranking` |
+| **E69 项目网格（圆形格／编号菜单）** 🆕 | 服务项目多，要像菜单摊开给人挑 | 六到十格并排，每格一张圆图或方图＋项目名，可加「任选 N 项」，`a grid of 6–10 circular or square service cells, each with an image and a name, optionally headed by a pick-any-N line` |
+| **E70 BEFORE／AFTER 打码对照** 🆕 | 有真实前后成果（医美／护肤） | 两张前后对照照并排、脸部打码，`two before-and-after photographs side by side with the faces pixelated`。🔴 必须真实客户，不可生成 |
+| **E71 圆形保证印章** 🆕 | 要一个「保证／手工／新品」的戳 | 一枚圆形印章式徽章压在角落，`a circular stamp-style badge pressed into one corner` |
+| **E72 设备／仪器实拍当证据** 🆕 | 卖「我用的是哪一台」 | 把实际使用的仪器／设备实拍放在画面里当证据，`the actual machine or equipment photographed in frame as proof` |
+| **E73 引导箭头画在主体上** 🆕 | 要把「会怎么变」直接画出来 | 白色引导线顺着主体轮廓画出去并带箭头指方向，`white guide lines drawn along the subject's contour with arrowheads showing the direction of change` |
+| **E74 喇叭 icon ＋ 快讯条** 🆕 | 政策／新规一变就能发一张 | 一个喇叭 icon ＋ 一条像新闻快讯的横标，`a megaphone icon beside a news-flash style banner strip` |
+| **E75 描边框 pill（空心）** 🆕 | offer 要显眼但不想再多一块实色 | 一个只有描边、内部透明的圆角框装 offer，`an outlined transparent rounded-rectangle badge holding the offer` |
+| **E76 半透明大字水印** 🆕 | 要安静但有存在感 | 一个半透明的超大字压在主体背后当水印，`an oversized semi-transparent word sitting behind the subject as a watermark` |
+| **E77 斜线分隔关键词条** 🆕 | 底部要一行「我们是干嘛的」 | 底部一行关键词用斜线 / 分隔连成一条，`a single bottom line of keywords separated by slashes` |
+| **E78 数字算式（＋／＝）** 🆕 | 把方案写成一条算式，一眼看懂送多少 | 几个彩色大数字并排，中间用 ＋ 和 ＝ 连起来，`several large coloured numerals in a row joined by plus and equals signs` |
+| **E79 品牌图形条纹底** 🆕 | 要有品牌感又不想放照片 | 整张底铺品牌图形（斜条／格纹／重复 logo），`the whole background filled with a repeating brand pattern — diagonal stripes, checks or a repeated mark` |
+| **E80 价格错位排版** 🆕 | 价格就是主视觉 | 价格拆开排：整数超大、小数与货币符号缩小贴在角上，`the price broken into parts — huge integer, small decimals and currency symbol tucked at its shoulder` |
+| **E81 产品纹理超大特写** 🆕 | 讲工艺／口感／质地 | 把产品放到极大只看得到纹理，`the product blown up so large that only its texture is visible` |
+| **E82 同产品多色扇形排开** 🆕 | 有多色／多款 | 同一个产品的多个颜色扇形展开排列，`the same product in several colourways fanned out in an arc` |
+| **E83 周年数字竖排** 🆕 | 周年庆／几周年 | 周年数字竖排在一侧，配一枚圆形折扣章，`the anniversary number set vertically down one side beside a circular discount stamp` |
+| **E84 产品规格卡（左图｜右规格）** 🆕 | 3C／高单价要写清规格与分期 | 一张带色框的卡片，左边产品图、右边规格与分期价，`a colour-outlined card with the product image on the left and specs plus instalment price on the right` |
+| **E85 成果数字条** 🆕 | 公益／使命角度，要写已经做到多少 | 底部一条实色横条写已达成的数字，`a solid bottom bar stating the impact numbers achieved so far` |
+| **E86 竖排细明体标题** 🆕 | 要小红书那种安静质感 | 细明体标题竖排在画面留白处，`a thin Mincho-style headline set vertically in the negative space` |
+| **E87 礼盒平拍俯视** 🆕 | 把产品讲成「送人有面子」 | 礼盒打开从正上方平拍，旁边缎带／干花点缀，`an opened gift box shot flat from directly above, styled with ribbon and dried flowers` |
+| **E88 黑白照 ＋ 单色情绪字** 🆕 | 要情绪、要被转发 | 整张黑白纪实照 ＋ 一句红色（或单一强调色）粗体情绪句，`a full black-and-white documentary photograph with one bold red emotional line over it` |
+| **E89 📍地点 pill** 🆕 | 分店／楼盘／服务范围要点名地方 | 一颗小胶囊标签前面一个 📍 写地点名，`a small pill label prefixed with a location pin naming the place` |
 
 > 🔴 **假文字三形态（分开守，别混）：** ① **见证（✅ 鼓励用、只是要真）** —— 评论 / 聊天 / 案例截图是**很强的社证、鼓励做**，但要**真的**（真客户后期贴，或先留占位让用户填真的），**别让模型编假的冒充真客户发**。**见证本身不是红线。**② **乱码 UI** —— 画面里屏幕 / 图表 / 手机内容一律 `blurred abstract, NO legible text`（防乱码）。③ **白名单短标签** —— 只渲染**引号里指定的中文**，其余不出字（品牌 / 工具英文除外、要拼对）。
 
@@ -1145,7 +1201,7 @@ metadata:
    b) **字号层级**：① 大数字/大词 hero 型（一个词最大，如「1天」）② 大标题型（一句话最大）③ 均衡型。
    c) **字体感**：① 粗黑·醒目有力（默认）② 圆润·亲和 ③ 手写·随性 ④ 简约·干净。
    d) **正文字颜色**：① 白字+黑描边（最稳百搭·默认）② 品牌色 ③ 亮黄 ④ 其他。
-8. 🧩 **主视觉元素（可多选）** —— 🔴🔴 **把整个 57 元素库分组列全给学员勾**（不是 Claude 挑几个），让他回编号多选；Claude 只按漏斗层在几个后面标「⭐」：
+8. 🧩 **主视觉元素（可多选）** —— 🔴🔴 **把整个 113 元素库分组列全给学员勾**（不是 Claude 挑几个），让他回编号多选；Claude 只按漏斗层与他的行业在 **6–8 个**后面标「⭐推荐」。🔴 **超过 100 个了，一定按下面的分组名一组一行列，别打散成一长串**：
    > **文字 / 数字**：① 超大数字 hero ② 受众 pill ③ 色块横幅 ④ 单字变色高亮 ⑤ icon 打勾清单 ⑥ 四格利益条
    > **价格 / 紧迫（只 BoFu）**：⑦ 价格锚 ⑧ 星爆价格徽章 ⑨ 金色星爆 ⑩ 原价删除线对比 ⑪ 紧迫 ribbon（名额有限）
    > **证据 / 社证**：⑫ 学员合照拼贴 ⑬ 评论/聊天截图卡 ⑭ 数据成效面板 ⑮ 案例缩略图网格 ⑯ E1 作品环绕圈
@@ -1155,6 +1211,14 @@ metadata:
    > **🆕 2026-09-08 新增**：㉛ 手绘圈标注重点 ㉜ 照片墙散贴拼贴 ㉝ 顶部小图三格条 ㉞ 工具 logo 发光光晕 ㉟ 单价拆算小字(只BoFu) ㊱ 讲师头像背书角标 ㊲ 带子/条幅缠绕 ㊳ 人群中的那一个 ㊴ 黑胶囊痛点标签 ㊵ 编号徽章①②③ ㊶ 底部认证徽章条
    > **🆕 行业赛道新增**：㊷ 荧光笔划重点 ㊸ 引线标注 ㊹ 手写体标题压角 ㊺ 光轨扫过 ㊻ 星号条件小字 ㊼ 规格 icon 条
    > **🆕 中文 B2B／自家广告新增（回数字 48–57）**：48 icon 功能列(图标＋标题＋两行说明) 49 日均价拆算巨字(只BoFu) 50 白色打勾胶囊条 51 弧形副标带 52 双品牌 logo 并排＋关键词用对方品牌色 53 环形箭头闭环(串三张场景卡) 54 场景小卡贴渠道标签 55 双色礼包条(条件｜赠品·只BoFu) 56 两数字横向对撞＋中间闪电 57 四周飞散技能标签
+   > **🆕 版面结构／构图**：58 多列大纲块 · 64 上下两排一一对应(❌症状→✅解法) · 70 斜切色块 · 74 左右分色对抗 · 76 全出血人物(不留白边) · 78 衬线断行大字 · 100 半透明大字水印 · 110 竖排细明体标题
+   > **🆕 数字／价格**：72 并排规格价格卡(2–3格) · 79 数字＋单位组合大字 · 102 数字算式(＋／＝) · 104 价格错位排版 · 107 周年数字竖排 · 108 产品规格卡(左图｜右规格分期)
+   > **🆕 标签／角标／条**：61 贴纸标(便利贴感) · 66 左上角折角标 · 88 底部资料块(薪资・地点・联络) · 89 绿色 WhatsApp 联络条 · 98 喇叭 icon＋快讯条 · 99 描边框 pill(空心) · 101 斜线分隔关键词条 · 109 成果数字条 · 113 📍地点 pill
+   > **🆕 资格／保证／奖项**：77 奖杯／奖座实体 · 80 证书细线外框 · 92 金色徽带／绶带 · 94 BEFORE／AFTER 打码对照(必须真实) · 95 圆形保证印章 · 96 设备／仪器实拍当证据
+   > **🆕 流程／网格**：65 编号步骤流程(1→2→3) · 69 赠品圆卡组(一大三小) · 73 奖池／赠品网格 · 75 数量 ×N 红角标 · 90 时段上下分段(☀️／🌙) · 93 项目网格(圆形格／编号菜单·可任选N项)
+   > **🆕 产品呈现**：83 液体／材料飞溅 · 84 由小到大排成上升线 · 85 实物卡片扇形叠放 · 86 产品俯拍拼盘 · 87 手举产品特写(手入镜) · 105 产品纹理超大特写 · 106 同产品多色扇形排开 · 111 礼盒平拍俯视
+   > **🆕 人物／插画**：59 手托发光核心球 · 63 卡通插画人物／吉祥物 · 67 对话泡／云朵框 · 81 口语对话体文字 · 82 一排人并肩站 · 91 迷你人偶站在主体上
+   > **🆕 场景／隐喻／底**：60 单一隐喻物件撑全张 · 62 手机破出画框＋内容飞散 · 68 本地地标剪影 · 71 具体障碍物实拍 · 97 引导箭头画在主体上 · 103 品牌图形条纹底 · 112 黑白照 ＋ 单色情绪字
    > 🔴 真 logo / 合照 / 截图 / 认证一律**后期贴**，prompt 别画。
 
 8b. 🕺 **人物动作 pose**（主体有人时才问）—— 🔴 **列全 A–I 让他挑**（Claude 标⭐推荐；POSE 铁律＝动词+受力对象）：
