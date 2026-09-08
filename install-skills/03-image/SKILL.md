@@ -802,6 +802,16 @@ metadata:
 | **E21 光轨扫过** 🆕 | 要气势、要动感（健身／促销） | 一道彩色光轨从主体身后横扫过去，`a sweeping neon light streak arcing behind the subject` |
 | **E22 星号条件小字** 🆕 | 有赠品／优惠但有条件，要写清楚 | 大字旁边一小段 `*With purchase of…` 星号条件，`a small asterisked condition note beside the offer headline` |
 | **E23 规格 icon 条** 🆕 | 房／车／产品要一眼看到规格 | 底部三到四格并排，每格一个 icon ＋ 一个数字，`a bottom row of 3–4 spec cells, each an icon plus one number` |
+| **E24 icon 功能列（图标＋标题＋两行说明）** 🆕 | 要一次讲四个功能又不能变成流水清单 | 左侧竖排四行，每行＝圆角方形彩色 icon ＋ 一句粗标题 ＋ 两行细灰小字，`a vertical list of 4 feature rows down one side, each row = a rounded-square colour icon + a bold short title + two lines of thin grey sub-copy` |
+| **E25 日均价拆算巨字** 🆕 | 年费／整笔价钱听起来贵，要变便宜（只 BoFu） | 把价格拆成「每天 RM X」当主视觉最大字，`the price broken down to a per-day figure as the hero type: 'RM3 / day', that daily number is the single biggest element` |
+| **E26 白色打勾胶囊条** 🆕 | 卖点要「一颗一颗」看得清，不要变成一坨清单 | 每条卖点各自装在一颗白色圆角胶囊里、左边一个绿勾、胶囊之间留空，`each benefit sits inside its own white rounded-capsule chip with a green check at the left, chips stacked with gaps, NOT a plain bullet list` |
+| **E27 弧形副标带** 🆕 | 副标要有一点动感，不要平铺直叙 | 副标沿一道微微上扬的弧线／弯曲缎带排，`the sub-headline set on a gentle upward arc / curved ribbon under the main title` |
+| **E28 双品牌 logo 并排 ＋ 关键词用对方品牌色** 🆕 | 讲整合／对接／联名（比画一个链条 icon 有说服力） | 顶部两个 logo 并排、中间一道细竖线；标题里对方品牌名**直接用对方的品牌色**，`two brand logos side by side at the very top separated by a thin vertical divider` ＋ `the partner brand's name in the headline rendered in the partner's own brand colour`。🔴 真 logo 后期贴 |
+| **E29 环形箭头闭环（串三张场景卡）** 🆕 | 要讲「会转起来／会回头」的循环，不是一条直线流程 | 一圈大的环形箭头绕着中间主体，环上钉三张小圆形场景照，每张一个阶段，`a large circular arrow loop in [强调色] running around the central subject, with 3 small round scene photos pinned on the loop, each captioned as one stage` |
+| **E30 场景小卡贴渠道标签** 🆕 | 要说明「这几个来源／渠道都收得进来」 | 右侧竖排三张小场景卡，每张左上角一个实色小标签写那个渠道名，`a right-hand column of 3 small scene cards stacked vertically, each card carrying a small solid colour tab label in its top-left corner naming that channel` |
+| **E31 双色礼包条（条件｜赠品）** 🆕 | 有赠品但有条件，要一条讲完（只 BoFu） | 一条横胶囊左右两半不同色：左半写条件、右半写送什么，右端放赠品小图，`one horizontal capsule bar split into two colour halves — left half states the condition, right half states the free gift — with a small product thumbnail at the right end` |
+| **E32 两数字横向对撞 ＋ 中间闪电** 🆕 | 讲「同一件事从 X 变成 Y」的效率差 | 两个巨大数字并排同一水平线，中间一道闪电，左边旧数字压暗、右边新数字用亮色，`two oversized numbers placed side by side on the same baseline with a lightning bolt between them, the left/old number dimmed and the right/new number in the bright accent colour` |
+| **E33 四周飞散技能标签** 🆕 | 要让人感觉「会的东西很多」，又不想排成整齐的 icon 圈 | 主体周围随意散布浅色小标签，各自带一点角度，每个只放一个短词，`small light-coloured tag chips scattered loosely around the subject at slight random angles, each holding one short skill word` |
 
 > 🔴 **假文字三形态（分开守，别混）：** ① **见证（✅ 鼓励用、只是要真）** —— 评论 / 聊天 / 案例截图是**很强的社证、鼓励做**，但要**真的**（真客户后期贴，或先留占位让用户填真的），**别让模型编假的冒充真客户发**。**见证本身不是红线。**② **乱码 UI** —— 画面里屏幕 / 图表 / 手机内容一律 `blurred abstract, NO legible text`（防乱码）。③ **白名单短标签** —— 只渲染**引号里指定的中文**，其余不出字（品牌 / 工具英文除外、要拼对）。
 
@@ -1135,7 +1145,7 @@ metadata:
    b) **字号层级**：① 大数字/大词 hero 型（一个词最大，如「1天」）② 大标题型（一句话最大）③ 均衡型。
    c) **字体感**：① 粗黑·醒目有力（默认）② 圆润·亲和 ③ 手写·随性 ④ 简约·干净。
    d) **正文字颜色**：① 白字+黑描边（最稳百搭·默认）② 品牌色 ③ 亮黄 ④ 其他。
-8. 🧩 **主视觉元素（可多选）** —— 🔴🔴 **把整个 47 元素库分组列全给学员勾**（不是 Claude 挑几个），让他回编号多选；Claude 只按漏斗层在几个后面标「⭐」：
+8. 🧩 **主视觉元素（可多选）** —— 🔴🔴 **把整个 57 元素库分组列全给学员勾**（不是 Claude 挑几个），让他回编号多选；Claude 只按漏斗层在几个后面标「⭐」：
    > **文字 / 数字**：① 超大数字 hero ② 受众 pill ③ 色块横幅 ④ 单字变色高亮 ⑤ icon 打勾清单 ⑥ 四格利益条
    > **价格 / 紧迫（只 BoFu）**：⑦ 价格锚 ⑧ 星爆价格徽章 ⑨ 金色星爆 ⑩ 原价删除线对比 ⑪ 紧迫 ribbon（名额有限）
    > **证据 / 社证**：⑫ 学员合照拼贴 ⑬ 评论/聊天截图卡 ⑭ 数据成效面板 ⑮ 案例缩略图网格 ⑯ E1 作品环绕圈
@@ -1144,6 +1154,7 @@ metadata:
    > **其他**：㉖ 环绕 icon 徽章圈 ㉗ HRDC/认证徽章 ㉘ webinar 报名按钮 ㉙ E3 手指指向证据 ㉚ 学员合照(单张头像)
    > **🆕 2026-09-08 新增**：㉛ 手绘圈标注重点 ㉜ 照片墙散贴拼贴 ㉝ 顶部小图三格条 ㉞ 工具 logo 发光光晕 ㉟ 单价拆算小字(只BoFu) ㊱ 讲师头像背书角标 ㊲ 带子/条幅缠绕 ㊳ 人群中的那一个 ㊴ 黑胶囊痛点标签 ㊵ 编号徽章①②③ ㊶ 底部认证徽章条
    > **🆕 行业赛道新增**：㊷ 荧光笔划重点 ㊸ 引线标注 ㊹ 手写体标题压角 ㊺ 光轨扫过 ㊻ 星号条件小字 ㊼ 规格 icon 条
+   > **🆕 中文 B2B／自家广告新增（回数字 48–57）**：48 icon 功能列(图标＋标题＋两行说明) 49 日均价拆算巨字(只BoFu) 50 白色打勾胶囊条 51 弧形副标带 52 双品牌 logo 并排＋关键词用对方品牌色 53 环形箭头闭环(串三张场景卡) 54 场景小卡贴渠道标签 55 双色礼包条(条件｜赠品·只BoFu) 56 两数字横向对撞＋中间闪电 57 四周飞散技能标签
    > 🔴 真 logo / 合照 / 截图 / 认证一律**后期贴**，prompt 别画。
 
 8b. 🕺 **人物动作 pose**（主体有人时才问）—— 🔴 **列全 A–I 让他挑**（Claude 标⭐推荐；POSE 铁律＝动词+受力对象）：
